@@ -1,20 +1,20 @@
-#  Welcome to Khadija's Cybersecurity & Policy Hub! 
+#  Welcome to Khadija's Cybersecurity & Policy Hub!
 
-Hi there! I'm **Khadija**, a cybersecurity graduate student and policy strategist specializing in ** Cyber Threat Intelligence, AI Governance, and Risk Management**. This space is where I showcase my research, share projects, and contribute to the cybersecurity community.
+Hi there! I'm **Khadija**, a cybersecurity graduate student and policy strategist specializing in **Cyber Threat Intelligence, AI Governance, and Risk Management**. This space is where I showcase my research, share projects, and contribute to the cybersecurity community.
 
-Whether you're here to explore my research on cloud AI security, dive into threat intelligence frameworks, or learn about the intersection of cybersecurity and policy, I hope you find value and inspiration. Let's connect and grow together in building a safer digital world!
+Whether you're here to explore my research on securing space systems and autonomous AI, dive into threat intelligence frameworks, or learn about the intersection of cybersecurity and policy, I hope you find value and inspiration. Let's connect and grow together in building a safer digital world!
 
 ---
 
 ## About Me
 
-🎓 **M.S. in Information Security Policy & Management** — Carnegie Mellon University, Heinz College
+🎓 **M.S. candidate, Information Security Policy & Management**, Carnegie Mellon University, Heinz College (Boeing Scholar, expected Spring 2027)
 
-🎓 **B.S. in Cybersecurity** — George Washington University
+🎓 **Bachelor of Professional Studies in Cybersecurity, summa cum laude**, George Washington University
 
-🌍 **Senior Fellow & Region Liaison** — Cyber Security Forum Initiative (CSFI), Middle East & Africa
+🌍 **Senior Fellow & Region Liaison**, Cyber Security Forum Initiative (CSFI), Middle East & Africa
 
-🔬 **Research Focus:** Identity-centric threat mapping for cloud AI infrastructure
+🔬 **Research Focus:** Cybersecurity and AI governance for space-based and autonomous critical infrastructure
 
 💡 **Passion:** Bridging technical cybersecurity depth with policy and strategic thinking
 
@@ -24,11 +24,11 @@ Whether you're here to explore my research on cloud AI security, dive into threa
 
 ## What You'll Find Here 👀
 
-🔍 **Research Projects:** Cloud security frameworks, threat modeling, and AI governance analysis
+🛰️ **Space Security:** Threat intelligence and orbital analysis for the space, ground, and link segments
 
-🛡️ **Threat Intelligence:** MITRE ATT&CK and ATLAS-based analysis and mapping
+🔍 **Research Projects:** AI governance, threat modeling, and cloud security frameworks
 
-🏗️ **Home Labs & Tools:** Hands-on cybersecurity environments and utilities
+🛡️ **Threat Intelligence:** MITRE ATT&CK, ATLAS, and SPARTA-based analysis and mapping
 
 📝 **Policy & Analysis:** Cybersecurity risk assessments, privacy analysis, and regulatory frameworks
 
@@ -36,15 +36,22 @@ Whether you're here to explore my research on cloud AI security, dive into threa
 
 ## Featured Projects
 
-### 🗺️ BlastMap
-An identity-centric threat mapping framework for cloud AI infrastructure — mapping MITRE ATLAS attack tactics to machine identity over-privilege in AWS environments. Includes cost-of-breach analysis, live attack simulation tables, and compliance mapping to NIST 800-53 and EU AI Act.
+### 🤖 [Space-Cyber Brief Crew](https://github.com/ktaki8/space-cyber-brief-crew)
+A governed multi-agent pipeline that turns space-cyber reporting into a structured daily intelligence brief, then measures whether the agents followed their analytic rules. Includes prompt-injection defenses, a brief auditor that traces every claim to a source, a red-team mode, SPARTA mapping, and orbital fact-checks. Selected for Black Hat MEA Arsenal.
 
-### 🔐 BreachGuard
-A Password Breach Aggregator integrating Have I Been Pwned API and CISA KEV data, featuring breach visualizations and ROI analysis for organizational security investments.
+Paper: *Governing the Intelligence Loop: Architectural Mitigations for Epistemic Fragility in Autonomous Space-Cyber Threat Analysis* (preprint, [doi:10.5281/zenodo.22839735](https://doi.org/10.5281/zenodo.22839735))
+
+### 🛰️ [OrbitalWatch](https://github.com/ktaki8/orbitalwatch)
+Open-source indications and warning for space: detects rendezvous, proximity, and co-orbital maneuvers from public orbital (TLE) data, with a Kosmos-2612 / ICEYE-X36 case study. My CMU master's thesis project.
+
+### 🗺️ BlastMap
+An identity-centric threat mapping framework for cloud AI infrastructure, mapping MITRE ATLAS attack tactics to machine identity over-privilege in AWS environments. Includes cost-of-breach analysis, live attack simulation tables, and compliance mapping to NIST 800-53 and the EU AI Act.
 
 ### ⚡ Quantum Computing & Cybersecurity
 Research on risk-based implications of quantum computing on cybersecurity, covering NIST post-quantum standards (FIPS 203/204/205) and harvest-now-decrypt-later threats.
 
+### 🔐 BreachGuard
+A Password Breach Aggregator integrating the Have I Been Pwned API and CISA KEV data, featuring breach visualizations and ROI analysis for organizational security investments.
 
 ---
 
@@ -68,18 +75,18 @@ Research on risk-based implications of quantum computing on cybersecurity, cover
 
 ## Frameworks & Methodologies
 
-`MITRE ATT&CK` · `MITRE ATLAS` · `NIST 800-53` · `NIST CSF` · `NICE Framework` · `EU AI Act` · `GDPR` · `Cigital RMF` · `Risk Anatomy`
+`MITRE ATT&CK` · `MITRE ATLAS` · `SPARTA` · `NIST 800-53` · `NIST CSF` · `NICE Framework` · `EU AI Act` · `GDPR` · `Cigital RMF` · `Risk Anatomy`
 
 ---
 
 ## Let's Connect! 🤝
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khadija-syada-taki/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khadijatakicyber)
 [![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://ktaki8.github.io)
 
 ---
 
-> *"Security is not just a technical problem — it's a policy, governance, and human problem."*
+> *"Security is not just a technical problem: it's a policy, governance, and human problem."*
 
 ---
 
