@@ -69,7 +69,7 @@ A Password Breach Aggregator integrating the Have I Been Pwned API and CISA KEV 
 
 🎤 **DEF CON 34, ICS Village** (August 2026): Human-aware multi-agent cyber defense for nuclear OT systems
 
-🎤 **Carnegie Mellon University Quantum Club** (November 2026): Invited lecture on quantum risk governance
+🎤 **Qiskit Fall Fest, Carnegie Mellon University Quantum Club** (November 2026): "Who Is Accountable When Cryptography Fails? Quantum Risk Governance" (invited lecture)
 
 🎤 **Black Hat MEA Arsenal**: Space-Cyber Brief Crew (selected; event rescheduled to May 2027)
 
