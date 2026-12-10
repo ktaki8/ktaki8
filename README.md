@@ -55,6 +55,26 @@ A Password Breach Aggregator integrating the Have I Been Pwned API and CISA KEV 
 
 ---
 
+## Publications
+
+📄 **Governing the Intelligence Loop: Architectural Mitigations for Epistemic Fragility in Autonomous Space-Cyber Threat Analysis.** K. Taki. Preprint, Zenodo, 2026. [doi:10.5281/zenodo.22839735](https://doi.org/10.5281/zenodo.22839735) · [code](https://github.com/ktaki8/space-cyber-brief-crew)
+
+📄 **Human-Aware Multi-Agent Cyber Defense for Distributed Nuclear OT Systems.** Co-author. AAAI Symposium Series (SuSS-26), 2026. [doi:10.1609/aaaiss.v9i1.42947](https://doi.org/10.1609/aaaiss.v9i1.42947)
+
+📝 **Quantum Risk Governance.** Working paper, Carnegie Mellon University, Heinz College (in progress).
+
+---
+
+## Talks
+
+🎤 **DEF CON 34, ICS Village** (August 2026): Human-aware multi-agent cyber defense for nuclear OT systems
+
+🎤 **Carnegie Mellon University Quantum Club** (November 2026): Invited lecture on quantum risk governance
+
+🎤 **Black Hat MEA Arsenal**: Space-Cyber Brief Crew (selected; event rescheduled to May 2027)
+
+---
+
 ## Tools & Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
