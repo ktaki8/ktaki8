@@ -41,8 +41,8 @@ A governed multi-agent pipeline that turns space-cyber reporting into a structur
 
 Paper: *Governing the Intelligence Loop: Architectural Mitigations for Epistemic Fragility in Autonomous Space-Cyber Threat Analysis* (preprint, [doi:10.5281/zenodo.22839735](https://doi.org/10.5281/zenodo.22839735))
 
-### 🛰️ [OrbitalWatch](https://github.com/ktaki8/orbitalwatch)
-Open-source indications and warning for space: detects rendezvous, proximity, and co-orbital maneuvers from public orbital (TLE) data, with a Kosmos-2612 / ICEYE-X36 case study. My CMU master's thesis project.
+### 🛰️ OrbitalWatch
+Indications and warning for space: detects rendezvous, proximity, and co-orbital maneuvers from public orbital (TLE) data, with a Kosmos-2612 / ICEYE-X36 case study. My CMU master's thesis project (in progress; not yet public).
 
 ### 🗺️ BlastMap
 An identity-centric threat mapping framework for cloud AI infrastructure, mapping MITRE ATLAS attack tactics to machine identity over-privilege in AWS environments. Includes cost-of-breach analysis, live attack simulation tables, and compliance mapping to NIST 800-53 and the EU AI Act.
